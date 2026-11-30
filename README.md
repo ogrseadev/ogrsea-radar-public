@@ -11,3 +11,10 @@
 - [Voicy](cases/voicy.md) · 同一功能在不同人群中的价值
 - [产品线索分析 Skill](skills/assess-product-lead/SKILL.md)
 - [来源、版权与数据说明](NOTICE.md)
+
+## 许可 / Licensing
+
+- 原创产品分析 Skill / Original analysis skill · [MIT](skills/assess-product-lead/LICENSE)
+- 有权授权的原创案例文字与分析 / Original case-study text and analysis · [CC BY 4.0](cases/LICENSE.md)
+
+第三方资料遵循各自的权利与条款。详见[来源、版权与数据说明](NOTICE.md)。
